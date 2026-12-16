@@ -6,8 +6,8 @@
     <stackLimit>1</stackLimit>
     <stages>
       <li>
-        <label>吃到不同的食物</label>
-        <description>新的食物，新的体验。不怕吃腻食物了！</description>
+        <label>Eating different foods</label>
+        <description>New food, new experience. I don't need to worry about getting tired of food!</description>
         <baseMoodEffect>1</baseMoodEffect>
       </li>
     </stages>
@@ -18,8 +18,8 @@
     <stackLimit>1</stackLimit>
     <stages>
       <li>
-        <label>丰富的食物</label>
-        <description>尝到了这么多丰富的食物，我的生活充满了色彩！</description>
+        <label>Abundant food</label>
+        <description>I have tasted so much rich food, how wonderful my life is!</description>
         <baseMoodEffect>2</baseMoodEffect>
       </li>
     </stages>
